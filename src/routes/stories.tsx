@@ -44,7 +44,8 @@ function StoriesPage() {
           {stories.map((s) => (
             <Link
               key={s.id}
-              to={`/stories/${s.slug}`}
+              to="/stories/$slug"
+              params={{ slug: s.slug }}
               className="card-elegant rounded-2xl overflow-hidden hover:shadow-[var(--shadow-gold)] transition-all"
             >
               {s.cover_image ? (
